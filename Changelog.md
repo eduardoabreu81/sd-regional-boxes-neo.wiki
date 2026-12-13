@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-regional-boxes-neo/releases).
 
+## v0.9.1 - reForge Support
+
+- **Runs on reForge (Gradio 6)** - the Regional Boxes panel loads when its accordion is opened, in txt2img and img2img; Forge Neo is unchanged
+
 ## v0.9.0 - Labels, Growing Fields and a Full Clear
 
 Asked for in [#2](https://github.com/eduardoabreu81/sd-regional-boxes-neo/issues/2):
