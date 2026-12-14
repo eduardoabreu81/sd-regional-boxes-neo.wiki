@@ -2,6 +2,12 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-regional-boxes-neo/releases).
 
+## v0.10.0 - Marks On Image On reForge
+
+- **Marks on image with Qwen-Image 2.1 on reForge** - put the picture to edit in **Reference images** (Reference 1), in txt2img or img2img, and draw the boxes: they are drawn on a copy of that picture when you generate, as they are on the img2img picture in Forge Neo. Needs the [Qwen-Image 2.1 extension](https://github.com/eduardoabreu81/qwen2.1-forge-neo) 0.4.0 or newer
+- **The picture you edit shows behind the boxes** - on reForge the panel shows Reference 1 behind the frame and offers **Draw on the input** wherever the marks go
+- Forge Neo works as before
+
 ## v0.9.1 - reForge Support
 
 - **Runs on reForge (Gradio 6)** - the Regional Boxes panel loads when its accordion is opened, in txt2img and img2img; Forge Neo is unchanged
