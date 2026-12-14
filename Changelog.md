@@ -2,6 +2,11 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-regional-boxes-neo/releases).
 
+## v0.10.2 - Resize By On reForge
+
+- **The frame follows "Resize by" on reForge** - with the panel opened before the "Resize by" tab, changing the scale left the frame at its old size; it now follows the size reForge shows, whichever was opened first
+- Forge Neo works as before
+
 ## v0.10.1 - Quieter reForge Console
 
 - **No "not verified with third-party scripts" notice for Regional Boxes on reForge** - reForge named it on every generation of a family it has not verified; Regional Boxes only writes the prompt (and draws the marks for Qwen-Image 2.1), so it runs the same on every model
