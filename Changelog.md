@@ -2,6 +2,14 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-regional-boxes-neo/releases).
 
+## v0.10.5 - One LoRA, Written Once
+
+- **A LoRA is no longer written twice when its weight is written another way** - `<lora:name:1>` and `<lora:name:1.0>` are the same LoRA, but an extension that rewrites the weight, such as Prompt Studio, made **Write to prompt** keep both, and the LoRA was applied twice. A prompt that already has both is cleaned up by the next **Write to prompt**
+- **A LoRA you delete from the Additional prompt leaves the prompt** - it used to come back on every **Write to prompt**. One you add from Forge's Lora tab is still kept
+- **A new weight in the Additional prompt replaces the old one** - the LoRA used to stay in the prompt at both weights
+
+The same LoRA in a box and in the Additional prompt at different weights is left as you wrote it.
+
 ## v0.10.4 - The Panel Says Why a Box Is Left Out
 
 - **Write to prompt names the boxes it left out, and what each one needs** - a **text** box without its *Exact words to write*, or a box without a description, used to stay out of the prompt with no word about it. The warning goes away as you fill it in (MOSS-Image, Ideogram and Ming-Image)
