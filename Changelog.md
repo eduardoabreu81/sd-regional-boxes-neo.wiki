@@ -2,6 +2,13 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-regional-boxes-neo/releases).
 
+## v0.10.4 - The Panel Says Why a Box Is Left Out
+
+- **Write to prompt names the boxes it left out, and what each one needs** - a **text** box without its *Exact words to write*, or a box without a description, used to stay out of the prompt with no word about it. The warning goes away as you fill it in (MOSS-Image, Ideogram and Ming-Image)
+- **A dimmed box in the list says what is missing** - for example *⚠ Exact words to write*, in the Regional Boxes tab and in full screen
+- **The list shows the type you just picked** - it stayed one change behind the menu, saying *object* for a box already set to *text*
+- **A LoRA added to a box shows in the list right away** - its trigger words only appeared there after the next edit
+
 ## v0.10.3 - Old Descriptions No Longer Come Back
 
 - **An edited or emptied Scene is what ends up in the prompt** - after emptying the Scene, or after Clear, **Write to prompt** brought the old description back, and it could even replace a new one. Whatever you changed last now wins, in the Ideogram and MOSS formats and in Ming's Style ([#3](https://github.com/eduardoabreu81/sd-regional-boxes-neo/issues/3), thanks to [@Saucermote](https://github.com/Saucermote))
