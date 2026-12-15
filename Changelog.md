@@ -2,6 +2,13 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-regional-boxes-neo/releases).
 
+## v0.10.3 - Old Descriptions No Longer Come Back
+
+- **An edited or emptied Scene is what ends up in the prompt** - after emptying the Scene, or after Clear, **Write to prompt** brought the old description back, and it could even replace a new one. Whatever you changed last now wins, in the Ideogram and MOSS formats and in Ming's Style ([#3](https://github.com/eduardoabreu81/sd-regional-boxes-neo/issues/3), thanks to [@Saucermote](https://github.com/Saucermote))
+- **Clear, then Write to prompt, empties the prompt too** - the description and the boxes leave it, and your LoRA tags stay; a plain prompt you typed yourself is not touched
+- **An emptied Meta leaves the MOSS layout** - it used to come back as well
+- **A Scene without boxes can be written to the prompt** - the button did nothing before the first box was drawn
+
 ## v0.10.2 - Resize By On reForge
 
 - **The frame follows "Resize by" on reForge** - with the panel opened before the "Resize by" tab, changing the scale left the frame at its old size; it now follows the size reForge shows, whichever was opened first
