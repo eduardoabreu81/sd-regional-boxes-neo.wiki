@@ -2,6 +2,16 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-regional-boxes-neo/releases).
 
+## v0.11.0 - A Timeline For MiniMax H3
+
+- **MiniMax H3 gets a timeline of shots** - split the clip, drag the cuts, and say in each shot what happens, how the camera moves and who speaks, in which language. **Write to prompt** turns it into the text layout H3 was trained on; in our test clip each cut came within two frames of its time ([the clip, its prompt and its settings](MiniMax-H3-Timeline))
+- **Any H3 prompt comes back to the timeline** - **Read from prompt** takes a prompt apart into shots, a plain one included. The line about the first and last picture and your LoRA tags stay as they were, and a reference prompt (Ref2VA) is left untouched
+- **The sound has its place** - one field for the soundscape and one for the music, for the whole clip
+- **The clip's length follows Frames** - change it and the cuts move with it
+- **Undo and Redo on the timeline** - for every change, a deleted shot or a **Clear** included
+- **In reForge's Video tab too** - the panel shows up there for H3, next to the settings the clip uses
+- **The "Tab" placement works on reForge** - with *Where the panel is* set to **Tab**, the panel did not appear in any tab
+
 ## v0.10.5 - One LoRA, Written Once
 
 - **A LoRA is no longer written twice when its weight is written another way** - `<lora:name:1>` and `<lora:name:1.0>` are the same LoRA, but an extension that rewrites the weight, such as Prompt Studio, made **Write to prompt** keep both, and the LoRA was applied twice. A prompt that already has both is cleaned up by the next **Write to prompt**
