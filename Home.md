@@ -4,4 +4,5 @@ Welcome to the Regional Boxes wiki. Installation and usage are in the [README](h
 
 ## Pages
 
+- [MiniMax H3 Timeline](MiniMax-H3-Timeline) - a clip made on the timeline of shots, from the panel to the result
 - [Changelog](Changelog) - what each version brought
