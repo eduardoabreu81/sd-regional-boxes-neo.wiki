@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-regional-boxes-neo/releases).
 
+## v0.13.0 - Auto Follows the Cloud API Model
+
+- **Boxes for hosted models** - while the [Cloud API](https://github.com/eduardoabreu81/sd-cloud-api) extension generates, **Auto** picks the format by the hosted model chosen in its accordion instead of the checkpoint: coordinates for FLUX 3 and Krea v3 Edit, the layout prompt for MOSS-Image and the JSON caption for Ideogram 4. Cloud API then sends the boxes to each model in the field it reads
+
 ## v0.12.0 - Layouts Kept Whole Through Dynamic Prompts
 
 - **Layouts reach the model whole with Dynamic Prompts on** - on reForge, with [Panchovix's sd-dynamic-prompts](https://github.com/Panchovix/sd-dynamic-prompts-reforge), the braces of MOSS-Image, Ming-Image, Ideogram, PAN 2 and FLUX 3 layouts are kept, while `{red|blue}` and wildcards in a caption or after the layout still pick one. It works with any dynamicprompts library from 0.32 on; with 0.31, the one sd-dynamic-prompts installs on Forge Neo, nothing changes and the panel still warns. The infotext and grid keep the prompt as you wrote it. Based on Panchovix's [reForge fork](https://github.com/Panchovix/sd-regional-boxes-reforge) of this extension, thanks to [@Panchovix](https://github.com/Panchovix)
